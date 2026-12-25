@@ -1,0 +1,15 @@
+bin/
+dist/
+.vercel/
+.env*
+*.zip
+*.pfx
+*.p12
+*.key
+*.pem
+__pycache__/
+FocusModeData/
+legacy/
+NewUI/
+desktop/sdk/
+/121826NewUI/DESIGN-HANDOFF.md
